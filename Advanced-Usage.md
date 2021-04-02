@@ -2,7 +2,7 @@ Searching for blob files is not the only purpose or functionality of this tool, 
 
 * **Search for Custom Token names**:
     - `etherblob {start_id} {end_id} --contracts --strings -N {testnet_name}`
-    - Searching for strings inside contract's data on testnets can yield some interesting results, as found on _Goerli_ testnet, you will usually find custom token names (e.g. `Test Mysterium token`, `HPERC721`, `dethCode`), or even some URLs along with the token's name (`ZBC Test Net https://zoobc.io/i/BZ`).
+    - Searching for strings inside contract's data on testnets can yield some interesting results, as found on _Goerli_ testnet, you will usually find custom token names (e.g. `Test Mysterium token`, `HPERC721`, `dEthcode`), or even some URLs along with the token's name (`ZBC Test Net https://zoobc.io/i/BZ`).
 
 * **Search for interesting contracts being deployed / parameters to contracts**: 
     - `etherblob {start_id} {end_id} --transactions --strings -N {testnet_name}`
