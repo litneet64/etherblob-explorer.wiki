@@ -11,7 +11,7 @@ Searching for blob files is not the only purpose or functionality of this tool, 
 * **Search for general sensitive data**:
     - `etherblob {start_id} {end_id} --transactions --contracts --strings -N {testnet_name}`
     - This two search locations have proved to contain lots of interesting info, where in one ocassion I found a DockerHub image URL along with a GitHub repo with code for a side-app and data for the contract it deployed (luckily it was just inside the Goerli testnet and not actually in Main). 
-    - Another interesting thing found on these locations are IPFS IDs to files or other links to a proper data storage solution.
+    - Another interesting thing found on these locations are IPFS IDs to files or other links to proper data storage solutions.
     - Could this be a new horizon for malicious actors scraping for sensitive data just as GitHub repos contain credentials sometimes?
 
 * **Count frequency / Get most common Ethereum mining clients for MainNet**:
